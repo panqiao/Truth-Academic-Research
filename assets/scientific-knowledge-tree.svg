@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 572" role="img" aria-labelledby="skt-title skt-desc" class="knowledge-tree">
+  <title id="skt-title">Schematic Scientific Knowledge Tree</title>
+  <desc id="skt-desc">Design schematic, not an analysis result. A foundational claim is supported by a replication. A consensus claim replicates that replication, and a robust claim supports the consensus. A shared dataset depends on the foundation and uses the same dataset as the replication. A citation cluster shares authorship with the shared dataset and contradicts the consensus. A weak claim requires independent validation of its link to the cluster. A negative result refutes the weak claim.</desc>
+  <rect width="880" height="572" fill="#fbfaf6"/>
+  <rect x="0.5" y="0.5" width="879" height="571" fill="none" stroke="#e0dbd1"/>
+  <rect x="16" y="100" width="236" height="416" rx="16" fill="#eef5f3"/>
+  <rect x="654" y="100" width="214" height="416" rx="16" fill="#f8f2ef"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M124 158 V104 H400 V78" stroke="#146158" stroke-width="2"/>
+    <path d="M756 158 V126 H500 V78" stroke="#7d5224" stroke-width="2"/>
+    <path d="M662 182 H226" stroke="#7d5224" stroke-width="2" stroke-dasharray="1.4 4" stroke-linecap="round"/>
+    <path d="M124 304 V214" stroke="#146158" stroke-width="5.5"/>
+    <path d="M124 304 V214" stroke="#eef5f3" stroke-width="2.2"/>
+    <path d="M756 304 V214" stroke="#52606e" stroke-width="1.5"/>
+    <path d="M662 328 H226" stroke="#53486e" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M124 450 V360" stroke="#146158" stroke-width="2"/>
+    <path d="M756 450 V360" stroke="#243044" stroke-width="1.8" stroke-dasharray="9 3.2 1.6 3.2"/>
+    <path d="M534 474 H654" stroke="#8a4038" stroke-width="2"/>
+  </g>
+  <g>
+    <polygon points="400,70 395.5,79 404.5,79" fill="#146158"/>
+    <polygon points="500,70 495.5,79 504.5,79" fill="#7d5224"/>
+    <polygon points="218,182 227,177.5 227,186.5" fill="#7d5224"/>
+    <polygon points="124,206 119.5,215 128.5,215" fill="#146158"/>
+    <polygon points="756,206 751.5,215 760.5,215" fill="#52606e"/>
+    <polygon points="218,328 227,323.5 227,332.5" fill="#53486e"/>
+    <polygon points="124,352 119.5,361 128.5,361" fill="#146158"/>
+    <polygon points="756,352 751.5,361 760.5,361" fill="#243044"/>
+    <polygon points="662,474 653,469.5 653,478.5" fill="#8a4038"/>
+  </g>
+  <g fill="#fffcf8" stroke="#243044" stroke-width="1.35">
+    <rect x="330" y="18" width="220" height="52" rx="10" fill="#f3f7f6" stroke="#172033" stroke-width="1.7"/>
+    <rect x="30" y="158" width="188" height="48" rx="8"/>
+    <rect x="662" y="158" width="188" height="48" rx="8"/>
+    <rect x="30" y="304" width="188" height="48" rx="8"/>
+    <rect x="662" y="304" width="188" height="48" rx="8"/>
+    <rect x="30" y="450" width="188" height="48" rx="8" fill="#f3faf8" stroke="#146158" stroke-width="1.6"/>
+    <rect x="346" y="450" width="188" height="48" rx="8"/>
+    <rect x="662" y="450" width="188" height="48" rx="8" fill="#fbf6f4" stroke="#8a4038" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+  <g fill="#172033" font-family="Inter, 'Segoe UI', 'Helvetica Neue', 'Liberation Sans', Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" dominant-baseline="middle">
+    <text x="440" y="44">Foundational claim</text>
+    <text x="124" y="182">Replication</text>
+    <text x="756" y="182">Shared dataset</text>
+    <text x="124" y="328">Consensus</text>
+    <text x="756" y="328">Citation cluster</text>
+    <text x="124" y="474">Robust claim</text>
+    <text x="440" y="474">Negative result</text>
+    <text x="756" y="474">Weak claim</text>
+  </g>
+  <g font-family="Inter, 'Segoe UI', 'Helvetica Neue', 'Liberation Sans', Arial, sans-serif" font-weight="600">
+    <text x="262" y="94" text-anchor="middle" fill="#146158" font-size="14">supports</text>
+    <text x="548" y="114" text-anchor="middle" fill="#7d5224" font-size="14">depends_on</text>
+    <text x="440" y="168" text-anchor="middle" fill="#7d5224" font-size="13">uses_same_dataset_as</text>
+    <text x="138" y="260" text-anchor="start" fill="#146158" font-size="14">replicates</text>
+    <text x="744" y="258" text-anchor="end" fill="#52606e" font-size="13">shares_authorship_with</text>
+    <text x="440" y="314" text-anchor="middle" fill="#53486e" font-size="14">contradicts</text>
+    <text x="138" y="406" text-anchor="start" fill="#146158" font-size="14">supports</text>
+    <text x="744" y="404" text-anchor="end" fill="#243044" font-size="12.5">requires_independent_validation</text>
+    <text x="584" y="460" text-anchor="middle" fill="#8a4038" font-size="14">refutes</text>
+  </g>
+  <text x="440" y="548" text-anchor="middle" fill="#4a5562" font-family="Inter, 'Segoe UI', 'Helvetica Neue', 'Liberation Sans', Arial, sans-serif" font-size="13">Schematic illustration. Not a result from a completed analysis.</text>
+</svg>
