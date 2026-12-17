@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Truth Academic — A claim-level reliability map</title>
+  <meta name="description" content="Truth Academic is designing a Scientific Knowledge Tree: a claim-level reliability map of the scientific literature. The verification system is in development. No benchmark or pilot result is claimed.">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="canonical" href="https://truthacademic.com/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Truth Academic — A claim-level reliability map">
+  <meta property="og:description" content="A design-stage Scientific Knowledge Tree. Claims are nodes. Typed evidence relations are edges. No benchmark or pilot result is claimed.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://truthacademic.com/">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Truth Academic",
+    "url": "https://truthacademic.com/",
+    "description": "Design-stage project for a claim-level reliability map of the scientific literature, called a Scientific Knowledge Tree."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg class="mark" viewBox="0 0 36 36" aria-hidden="true">
+          <circle cx="18" cy="7.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="8" cy="27" r="2.5" fill="none" stroke="#146158" stroke-width="1.4"/>
+          <circle cx="28" cy="27.5" r="2.5" fill="none" stroke="#8a4038" stroke-width="1.4"/>
+          <path d="M18 10.2 L8.7 24.2 M18 10.2 L27.2 24.6" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+        </svg>
+        <span>
+          <span class="brand-name">Truth Academic</span>
+          <span class="brand-domain">truthacademic.com · Design stage</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Page">
+        <a href="#map">The map</a>
+        <a href="#detection">Detection</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#status">Status</a>
+        <a href="https://github.com/panqiao/Truth-Academic-Research">Repository</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero wrap" id="top">
+      <p class="eyebrow">Scientific Knowledge Tree</p>
+      <h1>
+        <span class="h1-quiet">Not just search.</span>
+        <span class="h1-quiet">Not just summarization.</span>
+        <span class="h1-strong">A claim-level reliability map.</span>
+      </h1>
+      <p class="lede">Truth Academic Research is designing an AI system to map a scientific literature, read how its claims depend on one another, and mark unreliable branches for another look.</p>
+      <p class="lede">Modern science grows like a tree. Some branches are strong, supported by reproducible evidence. Others are built on weak claims, circular citations, selective reporting, image manipulation, or conclusions that were never independently verified.</p>
+      <p class="stage"><span class="stage-kicker">In development</span> The verification system and the analysis pipeline are at the design stage. This page does not report a benchmark, a validation pilot, or a demonstrated accuracy.</p>
+
+      <figure class="plate" id="map">
+        <div class="tree-wide">
+          <!-- TREE_SVG_START -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 572" role="img" aria-labelledby="skt-title skt-desc" class="knowledge-tree">
+  <title id="skt-title">Schematic Scientific Knowledge Tree</title>
+  <desc id="skt-desc">Design schematic, not an analysis result. A foundational claim is supported by a replication. A consensus claim replicates that replication, and a robust claim supports the consensus. A shared dataset depends on the foundation and uses the same dataset as the replication. A citation cluster shares authorship with the shared dataset and contradicts the consensus. A weak claim requires independent validation of its link to the cluster. A negative result refutes the weak claim.</desc>
+  <rect width="880" height="572" fill="#fbfaf6"/>
+  <rect x="0.5" y="0.5" width="879" height="571" fill="none" stroke="#e0dbd1"/>
+  <rect x="16" y="100" width="236" height="416" rx="16" fill="#eef5f3"/>
+  <rect x="654" y="100" width="214" height="416" rx="16" fill="#f8f2ef"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M124 158 V104 H400 V78" stroke="#146158" stroke-width="2"/>
+    <path d="M756 158 V126 H500 V78" stroke="#7d5224" stroke-width="2"/>
+    <path d="M662 182 H226" stroke="#7d5224" stroke-width="2" stroke-dasharray="1.4 4" stroke-linecap="round"/>
+    <path d="M124 304 V214" stroke="#146158" stroke-width="5.5"/>
+    <path d="M124 304 V214" stroke="#eef5f3" stroke-width="2.2"/>
+    <path d="M756 304 V214" stroke="#52606e" stroke-width="1.5"/>
+    <path d="M662 328 H226" stroke="#53486e" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M124 450 V360" stroke="#146158" stroke-width="2"/>
+    <path d="M756 450 V360" stroke="#243044" stroke-width="1.8" stroke-dasharray="9 3.2 1.6 3.2"/>
+    <path d="M534 474 H654" stroke="#8a4038" stroke-width="2"/>
+  </g>
+  <g>
+    <polygon points="400,70 395.5,79 404.5,79" fill="#146158"/>
+    <polygon points="500,70 495.5,79 504.5,79" fill="#7d5224"/>
+    <polygon points="218,182 227,177.5 227,186.5" fill="#7d5224"/>
+    <polygon points="124,206 119.5,215 128.5,215" fill="#146158"/>
+    <polygon points="756,206 751.5,215 760.5,215" fill="#52606e"/>
+    <polygon points="218,328 227,323.5 227,332.5" fill="#53486e"/>
+    <polygon points="124,352 119.5,361 128.5,361" fill="#146158"/>
+    <polygon points="756,352 751.5,361 760.5,361" fill="#243044"/>
+    <polygon points="662,474 653,469.5 653,478.5" fill="#8a4038"/>
+  </g>
+  <g fill="#fffcf8" stroke="#243044" stroke-width="1.35">
+    <rect x="330" y="18" width="220" height="52" rx="10" fill="#f3f7f6" stroke="#172033" stroke-width="1.7"/>
+    <rect x="30" y="158" width="188" height="48" rx="8"/>
+    <rect x="662" y="158" width="188" height="48" rx="8"/>
+    <rect x="30" y="304" width="188" height="48" rx="8"/>
+    <rect x="662" y="304" width="188" height="48" rx="8"/>
+    <rect x="30" y="450" width="188" height="48" rx="8" fill="#f3faf8" stroke="#146158" stroke-width="1.6"/>
+    <rect x="346" y="450" width="188" height="48" rx="8"/>
+    <rect x="662" y="450" width="188" height="48" rx="8" fill="#fbf6f4" stroke="#8a4038" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+  <g fill="#172033" font-family="Inter, 'Segoe UI', 'Helvetica Neue', 'Liberation Sans', Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" dominant-baseline="middle">
+    <text x="440" y="44">Foundational claim</text>
+    <text x="124" y="182">Replication</text>
+    <text x="756" y="182">Shared dataset</text>
+    <text x="124" y="328">Consensus</text>
+    <text x="756" y="328">Citation cluster</text>
+    <text x="124" y="474">Robust claim</text>
+    <text x="440" y="474">Negative result</text>
+    <text x="756" y="474">Weak claim</text>
+  </g>
+  <g font-family="Inter, 'Segoe UI', 'Helvetica Neue', 'Liberation Sans', Arial, sans-serif" font-weight="600">
+    <text x="262" y="94" text-anchor="middle" fill="#146158" font-size="14">supports</text>
+    <text x="548" y="114" text-anchor="middle" fill="#7d5224" font-size="14">depends_on</text>
+    <text x="440" y="168" text-anchor="middle" fill="#7d5224" font-size="13">uses_same_dataset_as</text>
+    <text x="138" y="260" text-anchor="start" fill="#146158" font-size="14">replicates</text>
+    <text x="744" y="258" text-anchor="end" fill="#52606e" font-size="13">shares_authorship_with</text>
+    <text x="440" y="314" text-anchor="middle" fill="#53486e" font-size="14">contradicts</text>
+    <text x="138" y="406" text-anchor="start" fill="#146158" font-size="14">supports</text>
+    <text x="744" y="404" text-anchor="end" fill="#243044" font-size="12.5">requires_independent_validation</text>
+    <text x="584" y="460" text-anchor="middle" fill="#8a4038" font-size="14">refutes</text>
+  </g>
+  <text x="440" y="548" text-anchor="middle" fill="#4a5562" font-family="Inter, 'Segoe UI', 'Helvetica Neue', 'Liberation Sans', Arial, sans-serif" font-size="13">Schematic illustration. Not a result from a completed analysis.</text>
+</svg>
+          <!-- TREE_SVG_END -->
+        </div>
+        <div class="tree-stack">
+          <p class="branch-name branch-robust">Robust branch</p>
+          <div class="claim claim-root">Foundational claim</div>
+          <div class="edge edge-supports"><span class="stem" aria-hidden="true"></span><span><code>supports</code></span></div>
+          <div class="claim">Replication</div>
+          <div class="edge edge-replicates"><span class="stem stem-double" aria-hidden="true"></span><span><code>replicates</code></span></div>
+          <div class="claim">Consensus</div>
+          <div class="edge edge-supports"><span class="stem" aria-hidden="true"></span><span><code>supports</code></span></div>
+          <div class="claim claim-robust">Robust claim</div>
+
+          <p class="branch-name branch-review">Under review</p>
+          <div class="claim">Shared dataset</div>
+          <ul class="crosslinks">
+            <li class="tone-amber"><code>depends_on</code> the foundational claim</li>
+            <li class="tone-amber"><code>uses_same_dataset_as</code> the replication</li>
+          </ul>
+          <div class="edge edge-auth"><span class="stem" aria-hidden="true"></span><span><code>shares_authorship_with</code></span></div>
+          <div class="claim">Citation cluster</div>
+          <ul class="crosslinks">
+            <li class="tone-plum"><code>contradicts</code> the consensus</li>
+          </ul>
+          <div class="edge edge-validate"><span class="stem" aria-hidden="true"></span><span><code>requires_independent_validation</code></span></div>
+          <div class="claim claim-weak">Weak claim</div>
+          <div class="edge edge-refutes"><span class="stem" aria-hidden="true"></span><span><code>refutes</code></span></div>
+          <div class="claim claim-neg">Negative result</div>
+        </div>
+        <figcaption>
+          Figure 1. Schematic Scientific Knowledge Tree. Cards are claims. A line is an evidence relation, and the arrow points at the claim the relation is about. The left branch is a replicated chain ending in a robust claim. The right branch is under review: shared data, overlapping authorship, a contradiction with the consensus, and a weak claim that still requires an independent check. A negative result refutes that weak claim. <span class="narrow-note">On a narrow screen, cross-branch relations are written as notes. </span>This drawing illustrates the design. It is not the output of a corpus analysis.
+        </figcaption>
+        <p class="legend-title">Evidence relations</p>
+        <ul class="legend">
+          <li>
+            <svg class="swatch" viewBox="0 0 36 10" aria-hidden="true"><line x1="1" y1="5" x2="35" y2="5" stroke="#146158" stroke-width="2"/></svg>
+            <code>supports</code>
+            <span class="gloss">Evidence offered for a claim.</span>
+          </li>
+          <li>
+            <svg class="swatch" viewBox="0 0 36 10" aria-hidden="true"><line x1="1" y1="5" x2="35" y2="5" stroke="#8a4038" stroke-width="2"/></svg>
+            <code>refutes</code>
+            <span class="gloss">Evidence offered against a claim.</span>
+          </li>
+          <li>
+            <svg class="swatch" viewBox="0 0 36 10" aria-hidden="true"><line x1="1" y1="3" x2="35" y2="3" stroke="#146158" stroke-width="1.6"/><line x1="1" y1="7" x2="35" y2="7" stroke="#146158" stroke-width="1.6"/></svg>
+            <code>replicates</code>
+            <span class="gloss">A result offered as a repeat of another.</span>
+          </li>
+          <li>
+            <svg class="swatch" viewBox="0 0 36 10" aria-hidden="true"><line x1="1" y1="5" x2="35" y2="5" stroke="#7d5224" stroke-width="2"/></svg>
+            <code>depends_on</code>
+            <span class="gloss">A claim that rests on another claim or source.</span>
+          </li>
+          <li>
+            <svg class="swatch" viewBox="0 0 36 10" aria-hidden="true"><line x1="1" y1="5" x2="35" y2="5" stroke="#53486e" stroke-width="2" stroke-dasharray="5 3"/></svg>
+            <code>contradicts</code>
+            <span class="gloss">A claim in direct tension with another.</span>
+          </li>
+          <li>
+            <svg class="swatch" viewBox="0 0 36 10" aria-hidden="true"><line x1="1" y1="5" x2="35" y2="5" stroke="#7d5224" stroke-width="2" stroke-dasharray="1.2 3.2" stroke-linecap="round"/></svg>
+            <code>uses_same_dataset_as</code>
+            <span class="gloss">Two claims drawing on the same underlying data.</span>
+          </li>
+          <li>
+            <svg class="swatch" viewBox="0 0 36 10" aria-hidden="true"><line x1="1" y1="5" x2="35" y2="5" stroke="#52606e" stroke-width="1.4"/></svg>
+            <code>shares_authorship_with</code>
+            <span class="gloss">Overlapping authors between the linked work.</span>
+          </li>
+          <li>
+            <svg class="swatch" viewBox="0 0 36 10" aria-hidden="true"><line x1="1" y1="5" x2="35" y2="5" stroke="#243044" stroke-width="1.7" stroke-dasharray="7 2.4 1.2 2.4"/></svg>
+            <code>requires_independent_validation</code>
+            <span class="gloss">A link that still needs a check outside the original chain.</span>
+          </li>
+        </ul>
+      </figure>
+    </section>
+
+    <section class="wrap" id="why">
+      <h2><span class="num">01</span>Why this matters</h2>
+      <div class="prose">
+        <p>Life science research has produced transformative discoveries, including DNA structure, CRISPR, mRNA vaccines, single-cell sequencing, and synthetic biology.</p>
+        <p>The same field also faces serious reproducibility and integrity challenges. The project is a response to that problem. It is not a completed audit of any of these areas.</p>
+      </div>
+      <ul class="challenges">
+        <li>Foundational claims may be cited thousands of times without independent validation.</li>
+        <li>Negative results are often unpublished or underweighted.</li>
+        <li>Papers may rely on repeated use of the same datasets, images, cell lines, or assumptions.</li>
+        <li>Some areas are vulnerable to image manipulation, statistical overfitting, selective reporting, or exaggerated therapeutic claims.</li>
+        <li>AI language models can summarize literature, but they often compress away methodological flaws, contradictory evidence, and hidden dependency chains.</li>
+      </ul>
+      <p class="note">The aim is a new infrastructure layer for discovery: a map at the level of claims, so a reader can see support, conflict, and missing checks that a summary tends to flatten.</p>
+    </section>
+
+    <section class="wrap" id="detection">
+      <h2><span class="num">02</span>Detection targets</h2>
+      <p class="section-lead">The design is aimed at the failure modes below. These are targets for a system that has not yet scanned a literature or produced a score.</p>
+      <ol class="targets">
+        <li>
+          <h3>Circular citation loops</h3>
+          <p>A claim appears well-supported because many papers cite it, but the citations trace back to the same original source or a small group of dependent studies.</p>
+        </li>
+        <li>
+          <h3>Unsupported foundational claims</h3>
+          <p>A downstream field may be built on assumptions that were never rigorously validated.</p>
+        </li>
+        <li>
+          <h3>Image and data integrity risks</h3>
+          <p>Signals the checker is intended to watch for include:</p>
+          <ul>
+            <li>Reused or duplicated microscopy images</li>
+            <li>Western blot band duplication</li>
+            <li>Suspicious image splicing</li>
+            <li>Repeated flow cytometry plots</li>
+            <li>Missing raw data</li>
+            <li>Inconsistent metadata</li>
+            <li>Figure-level inconsistencies across papers</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Statistical and analytical weaknesses</h3>
+          <ul>
+            <li>P-hacking</li>
+            <li>Underpowered animal studies</li>
+            <li>Selective endpoint reporting</li>
+            <li>Multiple testing without correction</li>
+            <li>Overinterpretation of omics data</li>
+            <li>Lack of independent validation cohorts</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Overclaimed translational relevance</h3>
+          <p>The project framing treats this as especially common in high-pressure life science areas such as cancer biomarkers, stem cell therapy, gene therapy, neurodegeneration mechanisms, immunotherapy targets, microbiome–disease associations, anti-aging interventions, preclinical vaccine platforms, and AI&#8209;discovered drug targets.</p>
+          <p>These areas are not inherently unreliable, but they often involve high publication pressure, complex data, expensive validation, and strong commercial incentives.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap" id="risks">
+      <h2><span class="num">03</span>Illustrative risk patterns</h2>
+      <p class="section-lead">General patterns in the biomedical literature, as named in the project framing. They are not findings from a completed audit, and they are not a claim that a field is unreliable as a whole.</p>
+      <table class="risk-table">
+        <thead>
+          <tr>
+            <th scope="col">Research direction</th>
+            <th scope="col">Common risk pattern</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Research direction">Cancer biomarkers</td>
+            <td data-label="Common risk pattern">Small cohorts, weak validation, overfitted signatures</td>
+          </tr>
+          <tr>
+            <td data-label="Research direction">Western blot-heavy mechanistic biology</td>
+            <td data-label="Common risk pattern">Image duplication, band splicing, selective presentation</td>
+          </tr>
+          <tr>
+            <td data-label="Research direction">Stem cell therapy</td>
+            <td data-label="Common risk pattern">Overclaimed regeneration effects, weak functional validation</td>
+          </tr>
+          <tr>
+            <td data-label="Research direction">Neurodegeneration targets</td>
+            <td data-label="Common risk pattern">Long citation chains built on fragile animal models</td>
+          </tr>
+          <tr>
+            <td data-label="Research direction">Microbiome studies</td>
+            <td data-label="Common risk pattern">Correlation overinterpreted as causation</td>
+          </tr>
+          <tr>
+            <td data-label="Research direction">Single-cell omics</td>
+            <td data-label="Common risk pattern">Cluster overinterpretation, batch effects, selective marker use</td>
+          </tr>
+          <tr>
+            <td data-label="Research direction">Gene therapy</td>
+            <td data-label="Common risk pattern">Safety claims based on incomplete long-term data</td>
+          </tr>
+          <tr>
+            <td data-label="Research direction">Immunotherapy targets</td>
+            <td data-label="Common risk pattern">Context-dependent effects generalized too broadly</td>
+          </tr>
+          <tr>
+            <td data-label="Research direction">Aging biology</td>
+            <td data-label="Common risk pattern">Broad claims from limited model systems</td>
+          </tr>
+          <tr>
+            <td data-label="Research direction">AI drug discovery</td>
+            <td data-label="Common risk pattern">Benchmark leakage, weak wet-lab confirmation</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="wrap" id="workflow">
+      <h2><span class="num">04</span>Conceptual workflow</h2>
+      <p class="section-lead">A planned sequence. None of these steps is running against a corpus on this site.</p>
+      <ol class="workflow">
+        <li>
+          <span class="step-num">01</span>
+          <div>
+            <h3>Scientific literature</h3>
+            <p>The papers of a field, taken as published.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <div>
+            <h3>Claim extraction</h3>
+            <p>Candidate claims would be lifted out of those papers to become nodes.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <div>
+            <h3>Evidence graph construction</h3>
+            <p>Claims would be joined by the typed evidence relations in Figure 1.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">04</span>
+          <div>
+            <h3>Citation dependency mapping</h3>
+            <p>Citations would be traced back to the claims and sources they actually rest on, including loops that return to a small set of studies.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">05</span>
+          <div>
+            <h3>Risk signal detection</h3>
+            <p>The design looks for circular citation, shared data, image and data-integrity signals, statistical weakness, and overclaimed translational relevance.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">06</span>
+          <div>
+            <h3>Reliability scoring</h3>
+            <p>A planned way to summarize support, contradiction, and an unmet need for an independent check. No score is defined or computed yet.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">07</span>
+          <div>
+            <h3>Knowledge tree pruning</h3>
+            <p>Weak branches would be flagged for re-examination. Pruning, in this design, does not mean deleting papers from the scientific record.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap" id="architecture">
+      <h2><span class="num">05</span>Planned architecture</h2>
+      <p class="section-lead">Three layers are planned. None of them is implemented on this site.</p>
+      <div class="layers">
+        <article class="layer">
+          <p class="tag">Planned</p>
+          <h3>Claim extractor</h3>
+          <p>Would identify candidate scientific claims in papers so they can stand as nodes.</p>
+        </article>
+        <article class="layer">
+          <p class="tag">Planned</p>
+          <h3>Citation–proposition aligner</h3>
+          <p>Would link a citation to the proposition it is being used to support, rather than treating every reference as equal weight.</p>
+        </article>
+        <article class="layer">
+          <p class="tag">Planned</p>
+          <h3>Methodology and integrity checker</h3>
+          <p>Would look for the statistical, image, and data-integrity signals listed under detection targets.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" id="audience">
+      <h2><span class="num">06</span>Who it is for</h2>
+      <p class="section-lead">Intended for people who need a claim-level reading of a literature. These are audiences the design has in mind, not customers or partners.</p>
+      <div class="audience">
+        <article>
+          <h3>Researchers</h3>
+          <p>To read a field as claims and dependencies, including places where a citation chain is thinner than it looks.</p>
+        </article>
+        <article>
+          <h3>Biotech and R&amp;D teams</h3>
+          <p>To see where a literature branch is too weak to carry a program decision without further checks.</p>
+        </article>
+        <article>
+          <h3>Funders</h3>
+          <p>To ask where a portfolio rests on a foundation that has not been independently validated.</p>
+        </article>
+        <article>
+          <h3>Research institutions</h3>
+          <p>To focus reproducibility and integrity attention on branches the map would flag for re-examination.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" id="status">
+      <h2><span class="num">07</span>Status and the HIV literature roadmap</h2>
+      <div class="status-panel">
+        <p class="status-flag">In development / planned</p>
+        <p>The verification system and the analysis pipeline are in design. No benchmark, validation pilot, accuracy result, or technical feasibility demonstration has been completed.</p>
+        <div class="status-grid">
+          <article>
+            <h3>Completed preparation</h3>
+            <p>An initial large-scale HIV literature corpus has been assembled. It has not been cleaned into an evidence tree, and it has not been used to score claims.</p>
+          </article>
+          <article>
+            <h3>Planned — not yet started</h3>
+            <ol>
+              <li>Large-scale literature cleaning.</li>
+              <li>Splitting the corpus by time period to construct an evidence tree, and separating robust, well-supported branches from weak or unsupported ones.</li>
+              <li>Holding out at least 20 years of literature as a final retrospective validation set. That holdout is a planned test. It has not been run.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Truth Academic Research is in early design and development. This page describes a planned system and a schematic.</p>
+      <div class="footer-links">
+        <a href="https://github.com/panqiao/Truth-Academic-Research">github.com/<wbr>panqiao/<wbr>Truth-Academic-Research</a>
+        <a href="https://github.com/panqiao/Truth-Academic-Research/blob/main/LICENSE">MIT License</a>
+      </div>
+      <p>truthacademic.com</p>
+    </div>
+  </footer>
+</body>
+</html>

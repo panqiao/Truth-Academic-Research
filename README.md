@@ -8,7 +8,9 @@ Modern science grows like a tree. Some branches are strong, supported by reprodu
 
 Our goal is to help researchers, funders, institutions, and biotech teams identify which scientific claims are reliable — and which branches of the literature need to be re-examined.
 
-![Scientific Knowledge Tree](assets/scientific-knowledge-tree.png)
+![Schematic Scientific Knowledge Tree. Cards are claims and lines are typed evidence relations. Illustrative design, not a completed analysis.](assets/scientific-knowledge-tree.svg)
+
+*Schematic only. The verification system is in design, and this figure is not an analysis result.*
 
 ---
 
